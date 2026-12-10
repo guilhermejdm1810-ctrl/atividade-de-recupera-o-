@@ -19,4 +19,4 @@ com limite de 10 resultados (paginação) para economizar memória.
 ```
 
 ## Autor
-Nome do aluno: ____________
+Nome do aluno: Guilherme Saymon Mendonça Silva 
